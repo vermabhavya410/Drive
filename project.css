@@ -1,0 +1,205 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #212529;
+    }
+
+    .nav-bar {
+      background-color: #ffffff;
+      box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+      /* border: 2px solid black; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #drive {
+      font-size: 22px;
+      font-weight: bold;
+      color: #0d6efd;
+    }
+
+    .nav-buttons {
+      margin-left: 300px;
+      height: 50px;
+      width: 400px;
+      /* border: 2px solid red; */
+      display: flex;
+      justify-content: space-between;
+    }
+
+    #login,
+    #signup {
+      height: 35px;
+      width: 100px;
+      font-size: 14px;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #login {
+      background-color: #0d6efd;
+      color: white;
+    }
+
+    #login:hover {
+      background-color: #0b5ed7;
+    }
+
+    #signup {
+      background-color: #6c757d;
+      color: white;
+    }
+
+    #signup:hover {
+      background-color: #5a6268;
+    }
+
+    .main-content {
+      /* border: 2px solid black; */
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+
+    .top-content {
+      /* border: 2px solid red; */
+      height: 450px;
+      display: flex;
+      justify-content: space-around;
+
+    }
+
+    .login-form {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      /* border:2px solid black; */
+      width: 400px;
+      height: 400px;
+      margin-top: 10px;
+      box-shadow: 0 9px 9px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    #sign-in {
+      text-align: center;
+      color: #0d6efd;
+    }
+
+    .lower-left-division1 {
+      /* border: 3px solid black; */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      height: 150px;
+      width: 320px;
+      margin-left: 40px;
+    }
+
+    .username {
+      font-size: 15px;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      background-color: transparent;
+      font-size: 15px;
+      padding: 8px;
+      color: black;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background-color: #f9f9f9;
+    }
+
+    .sign-in-button {
+      margin-left: 40px;
+      margin-top: 20px;
+      height: 35px;
+      width: 320px;
+      border-radius: 2px;
+      box-shadow: 0 9px 9px 3px rgba(0, 0, 0, 0.1);
+      background-color: #0d6efd;
+      color: white;
+      border: none;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .sign-in-button:hover {
+      background-color: #0b5ed7;
+    }
+
+
+    #left-bottom-text {
+      text-align: center;
+      font-size: 13px;
+      color: #6c757d;
+    }
+
+    #right-division {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      /* border: 2px solid blue; */
+      padding: 1%;
+      height: 400px;
+      width: 550px;
+      margin-top: 10px;
+    }
+
+    .rightTop {
+      /* border:2px solid green; */
+      margin-top: 10px;
+      color: #0d6efd;
+    }
+
+    #chooseFile {
+      margin-right: 90px;
+    }
+
+    #Upload {
+      background-color: #0d6efd;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 6px 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #Upload:hover {
+      background-color: #0b5ed7;
+    }
+
+    .rightBottom {
+      /* border:2px solid palevioletred; */
+      margin-top: 30px;
+      height: 250px;
+      color: #0d6efd;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .bottom-content {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      margin-top: 20px;
+      display: none;
+      /* hidden until admin logs in */
+    }
+
+    .bottom-content.active {
+      display: block;
+    }
+
+    .bottom-content h2 {
+      color: #0d6efd;
+    }
